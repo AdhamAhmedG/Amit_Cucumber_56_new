@@ -6,7 +6,7 @@ Scenario: Login with valid credentials
   Then  User is directed to Secure Area Page and success message appears
     @Sanity
 
-  Scenario Outline: Login with invalid username
+  Scenario Outline: Login with invalid usernames
     Given  User opens home page and click on forum Authentication
     When  User enter invalid "<username>" and "<password>" and click on login button
     Then  Error message appears
